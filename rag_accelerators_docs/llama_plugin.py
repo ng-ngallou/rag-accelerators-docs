@@ -14,7 +14,7 @@ vectorstore = Chroma(
     embedding_function=embeddings,
 )
 
-question = "What do you know about the RF system?"
+question = "How many rings does the booster have?"
 
 llm = OllamaLLM(model="llama3.2")
 retriever = vectorstore.as_retriever(search_kwargs={"k": 6})
