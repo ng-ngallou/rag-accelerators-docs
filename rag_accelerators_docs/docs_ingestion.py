@@ -22,6 +22,6 @@ splitter = RecursiveCharacterTextSplitter(
 chunks = splitter.split_documents(documents)
 print(f"Split into {len(chunks)} chunks")
 
-embeddings = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
-vectorstore = Chroma.from_documents(chunks, embeddings, persist_directory="./chroma_db")
+embeddings = HuggingFaceEmbeddings(model_name="BAAI/bge-small-en-v1.5")
+vectorstore = Chroma.from_documents(chunks, embeddings, persist_directory="./chroma_db_bge-small-en-v1.5")
 print("Vector store built and persisted.")
