@@ -33,14 +33,3 @@ faster model was kept. Curves in [`plots/`](plots/).
 
 Small eval set (20 questions); substring matching is a loose proxy; only
 retrieval is measured, not answer quality.
-
-## Running it
-
-```bash
-ollama pull llama3.2
-pip install -U langchain langchain-huggingface langchain-chroma \
-    langchain-ollama chromadb sentence-transformers pypdf matplotlib
-python ingest.py     # adjust to your filenames
-python query.py
-python evaluate.py
-```
